@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { Playfair_Display, DM_Sans } from "next/font/google";
+import { Analytics } from "@vercel/analytics/next";
 import "./globals.css";
 
 const playfair = Playfair_Display({
@@ -29,6 +30,7 @@ export default function RootLayout({
     <html lang="fr" className={`${playfair.variable} ${dmSans.variable}`}>
       <body style={{ fontFamily: "var(--font-body), system-ui, sans-serif" }}>
         {children}
+        <Analytics />
       </body>
     </html>
   );
